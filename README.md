@@ -20,7 +20,8 @@
 ## Demo
 
 <!-- DEMO_VIDEO -->
-[![Watch the demo](assets/demo-thumbnail.png)](assets/evidence-atlas-demo.mp4)
+
+https://github.com/user-attachments/assets/51d77d5a-c160-4945-8687-dc7b4bbac218
 
 *5:31 walkthrough: asking how recursive language models compare with long-context models, retrieval (RAG) and agents, then checking the article's numbers against the papers.*
 
