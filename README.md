@@ -1,12 +1,39 @@
+<div align="center">
+
 # Evidence Atlas
 
-Evidence Atlas is a research assistant that answers a question with an article built only from scientific papers. It finds the papers, reads them in full, and checks every claim twice. Every sentence, table cell and number links back to the exact passage it came from.
+**Ask a research question. Get an article written only from scientific papers, where every sentence leads back to an exact quote.**
 
-**Live app:** [https://137-23-55-128.sslip.io/](https://137-23-55-128.sslip.io/). Accounts need the admin's approval.
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](#running-it)
+[![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)](#web-app-architecture)
+[![React](https://img.shields.io/badge/React-frontend-61DAFB?logo=react&logoColor=black)](#web-app-architecture)
+[![AWS Bedrock](https://img.shields.io/badge/AWS-Bedrock-FF9900?logo=amazonaws&logoColor=white)](#models-per-role)
+[![LangChain Deep Agents](https://img.shields.io/badge/Deep%20Agents-LangGraph-1C3C3C?logo=langchain&logoColor=white)](#2--read-two-readers-and-a-routing-rule)
+[![Tests](https://img.shields.io/badge/tests-176%20passing-2EA44F)](#running-it)
 
+[**Live app**](https://137-23-55-128.sslip.io/) · [**Demo video**](#demo) · [**Architecture**](#system-overview) · [**Run it locally**](#running-it)
+
+</div>
+
+---
+
+## Demo
+
+<!-- DEMO_VIDEO -->
 [![Watch the demo](assets/demo-thumbnail.png)](assets/evidence-atlas-demo.mp4)
 
-*Demo (5:31): asking how recursive language models compare with long-context models, RAG and agents. Click the picture to open the video.*
+*5:31 walkthrough: asking how recursive language models compare with long-context models, retrieval (RAG) and agents, then checking the article's numbers against the papers.*
+
+## What it does
+
+Evidence Atlas finds the papers itself, reads them in full rather than just their abstracts, and checks every claim twice: first each fact it pulls out of a paper, then each sentence it writes. The live app needs an account, which the admin approves.
+
+| | |
+|---|---|
+| 🔎 **Finds** | Plans sub-questions, searches arXiv and OpenAlex, screens hundreds of abstracts, follows citations |
+| 📖 **Reads** | Extracts claims with exact quotes from whole papers, not abstracts or snippets |
+| ✅ **Checks** | A second model, from a different family, checks every claim, then every sentence, table cell and number |
+| 💬 **Chats** | Ask follow-up questions, dig deeper with new papers, or rewrite the article. Every answer is checked too |
 
 ---
 
