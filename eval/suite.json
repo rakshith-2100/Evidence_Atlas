@@ -1,0 +1,388 @@
+{
+  "note": "Drafted by Claude on 2026-12-05 for review. Must-find papers are Claude's picks, IDs checked against arXiv and PMC. attention and qkv-llm are the development set (tuned on), not in the eval.",
+  "criteria": {
+    "search": {
+      "about": "phase3 run, fresh model outputs each trial; HTTP responses shared",
+      "must_find_found_min": {
+        "easy": 4,
+        "medium": 3,
+        "hard": 3
+      },
+      "must_find_selected_min": {
+        "easy": 3,
+        "medium": 2,
+        "hard": 2
+      },
+      "every_sub_question_has_a_selected_paper": true,
+      "max_cost_usd": 0.4,
+      "max_minutes": 15
+    },
+    "page": {
+      "about": "phase5 run on <topic>-auto after the search trial",
+      "completes": true,
+      "traceability_pct": 100,
+      "final_sentence_support_pct_min": 95,
+      "every_sub_question_has_a_kept_claim": true,
+      "max_cost_usd": 0.75
+    },
+    "trials": {
+      "search_n": 5,
+      "page_n": 3
+    },
+    "metrics": "pass@k = 1 - C(n-c,k)/C(n,k); pass^k = C(c,k)/C(n,k); k = 1..n; n trials, c passes"
+  },
+  "topics": [
+    {
+      "name": "lora",
+      "tier": "easy",
+      "why": "narrow method topic with one clear origin paper and well-known follow-ups",
+      "page_level": true,
+      "topic": "How does LoRA (low-rank adaptation) fine-tune large language models, and how well does it compare with full fine-tuning?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2106.09685",
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "why": "the method itself"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2305.14314",
+          "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "why": "the most used follow-up"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2012.13255",
+          "title": "Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning",
+          "why": "why low rank works"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "1902.00751",
+          "title": "Parameter-Efficient Transfer Learning for NLP (adapters)",
+          "why": "the earlier alternative LoRA compares against"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2402.09353",
+          "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+          "why": "recent improvement, compares with LoRA and full fine-tuning"
+        }
+      ]
+    },
+    {
+      "name": "chain-of-thought",
+      "tier": "easy",
+      "why": "well-known prompting result, with a counter-evidence paper on faithfulness",
+      "page_level": false,
+      "topic": "Does chain-of-thought prompting improve reasoning in large language models, and are the written reasoning steps faithful?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2201.11903",
+          "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "why": "the original result"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2205.11916",
+          "title": "Large Language Models are Zero-Shot Reasoners",
+          "why": "'let's think step by step'"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2203.11171",
+          "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+          "why": "main improvement"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2205.10625",
+          "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+          "why": "variant on harder tasks"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2305.04388",
+          "title": "Language Models Don't Always Say What They Think",
+          "why": "counter-evidence: unfaithful explanations"
+        }
+      ]
+    },
+    {
+      "name": "rag",
+      "tier": "medium",
+      "why": "broad topic with many systems; the key papers span pre-training and inference-time retrieval",
+      "page_level": true,
+      "topic": "Does retrieval-augmented generation make large language models more factually accurate, and where does it fail?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2005.11401",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "why": "named the method"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2002.08909",
+          "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+          "why": "retrieval in pre-training"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2112.04426",
+          "title": "Improving language models by retrieving from trillions of tokens (RETRO)",
+          "why": "retrieval at scale"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2307.03172",
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "why": "a failure mode"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2310.11511",
+          "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "why": "recent fix for when to retrieve"
+        }
+      ]
+    },
+    {
+      "name": "moe",
+      "tier": "medium",
+      "why": "architecture topic across 7 years; old foundational papers are easy to bury under new ones",
+      "page_level": false,
+      "topic": "How do mixture-of-experts architectures let language models scale, and what are their trade-offs?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "1701.06538",
+          "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+          "why": "foundational"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2006.16668",
+          "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+          "why": "scaling MoE"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2101.03961",
+          "title": "Switch Transformers",
+          "why": "simplified routing"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2202.08906",
+          "title": "ST-MoE: Designing Stable and Transferable Sparse Expert Models",
+          "why": "training instability trade-off"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2401.04088",
+          "title": "Mixtral of Experts",
+          "why": "an open MoE LLM"
+        }
+      ]
+    },
+    {
+      "name": "speculative-decoding",
+      "tier": "medium",
+      "why": "inference topic with two independent origin papers from the same months",
+      "page_level": false,
+      "topic": "How does speculative decoding speed up large language model inference, and how much faster is it in practice?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2211.17192",
+          "title": "Fast Inference from Transformers via Speculative Decoding",
+          "why": "origin (Google)"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2302.01318",
+          "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+          "why": "origin (DeepMind)"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2305.09781",
+          "title": "SpecInfer: tree-based speculative inference",
+          "why": "tree verification"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2401.10774",
+          "title": "Medusa: Multiple Decoding Heads",
+          "why": "no separate draft model"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2401.15077",
+          "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+          "why": "strong recent variant"
+        }
+      ]
+    },
+    {
+      "name": "emergent-abilities",
+      "tier": "hard",
+      "why": "contested: the evidence conflicts, so the page must show both sides",
+      "page_level": true,
+      "topic": "Do large language models gain abilities suddenly as they scale, or is that an artefact of how they are measured?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2206.07682",
+          "title": "Emergent Abilities of Large Language Models",
+          "why": "the claim"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2304.15004",
+          "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+          "why": "the counter-claim"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2206.04615",
+          "title": "Beyond the Imitation Game (BIG-bench)",
+          "why": "the benchmark much of the evidence comes from"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2001.08361",
+          "title": "Scaling Laws for Neural Language Models",
+          "why": "smooth scaling of loss"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2203.15556",
+          "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
+          "why": "scaling evidence"
+        }
+      ]
+    },
+    {
+      "name": "test-time-compute",
+      "tier": "hard",
+      "why": "recent research (2024-25): tests whether search finds new work, not only classics",
+      "page_level": false,
+      "topic": "Does spending more computation at inference time (sampling, verification, long reasoning) improve the reasoning of large language models?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "arxiv",
+          "id": "2408.03314",
+          "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+          "why": "central study"
+        },
+        {
+          "paper_id": "P02",
+          "source": "arxiv",
+          "id": "2407.21787",
+          "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+          "why": "repeated sampling"
+        },
+        {
+          "paper_id": "P03",
+          "source": "arxiv",
+          "id": "2305.20050",
+          "title": "Let's Verify Step by Step",
+          "why": "process verifiers"
+        },
+        {
+          "paper_id": "P04",
+          "source": "arxiv",
+          "id": "2501.12948",
+          "title": "DeepSeek-R1",
+          "why": "long reasoning via RL"
+        },
+        {
+          "paper_id": "P05",
+          "source": "arxiv",
+          "id": "2501.19393",
+          "title": "s1: Simple test-time scaling",
+          "why": "minimal recipe"
+        }
+      ]
+    },
+    {
+      "name": "glp1-obesity",
+      "tier": "hard",
+      "why": "biomedical: trials, not arXiv; full text only from PMC. NEJM trials (STEP 1, SCALE, SURMOUNT-1, SELECT) have no PMC full text, so they cannot be must-find",
+      "page_level": true,
+      "topic": "Do GLP-1 receptor agonists such as semaglutide reduce body weight in adults with obesity, and is the weight kept off after stopping?",
+      "must_find": [
+        {
+          "paper_id": "P01",
+          "source": "pmc",
+          "id": "PMC7905697",
+          "title": "STEP 3: semaglutide vs placebo with intensive behavioral therapy (JAMA 2021)",
+          "why": "efficacy trial"
+        },
+        {
+          "paper_id": "P02",
+          "source": "pmc",
+          "id": "PMC7988425",
+          "title": "STEP 4: continued semaglutide vs placebo for weight maintenance (JAMA 2021)",
+          "why": "what happens on stopping"
+        },
+        {
+          "paper_id": "P03",
+          "source": "pmc",
+          "id": "PMC8753508",
+          "title": "STEP 8: semaglutide vs liraglutide (JAMA 2022)",
+          "why": "head-to-head comparison"
+        },
+        {
+          "paper_id": "P04",
+          "source": "pmc",
+          "id": "PMC9556320",
+          "title": "STEP 5: two-year effects of semaglutide (Nat Med 2022)",
+          "why": "long-term"
+        },
+        {
+          "paper_id": "P05",
+          "source": "pmc",
+          "id": "PMC9542252",
+          "title": "Weight regain after withdrawal of semaglutide: STEP 1 extension (Diabetes Obes Metab 2022)",
+          "why": "weight regain"
+        }
+      ]
+    }
+  ]
+}

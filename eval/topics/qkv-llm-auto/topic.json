@@ -1,0 +1,109 @@
+{
+  "topic": "How do query, key and value vectors work in the attention of large language models, and how have they been changed to make LLMs more efficient?",
+  "audience": "curious non-specialist",
+  "sub_questions": [
+    {
+      "question_id": "Q1",
+      "text": "How do query, key, and value vectors enable the standard attention mechanism in LLMs?",
+      "needed_fields": [
+        "mechanism",
+        "operation",
+        "complexity"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "text": "What sparse attention methods reduce the quadratic complexity of QKV attention in LLMs?",
+      "needed_fields": [
+        "method",
+        "sparsity_pattern",
+        "complexity_reduction"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "text": "How do linear attention and kernel-based approximations change QKV computation for efficiency?",
+      "needed_fields": [
+        "method",
+        "kernel",
+        "linear_complexity"
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "text": "How do memory-efficient exact attention algorithms optimize QKV operations in LLMs?",
+      "needed_fields": [
+        "algorithm",
+        "IO_optimization",
+        "memory_reduction"
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "text": "How do multi-query, grouped-query, and related attention variants change key-value heads for faster inference?",
+      "needed_fields": [
+        "variant",
+        "head_structure",
+        "inference_speedup"
+      ]
+    },
+    {
+      "question_id": "Q6",
+      "text": "How do KV cache compression and management techniques reduce memory footprint during LLM inference?",
+      "needed_fields": [
+        "technique",
+        "compression_method",
+        "memory_reduction"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "1904.10509"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "2305.13245"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2306.14048"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2205.14135"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2006.16236"
+    },
+    {
+      "paper_id": "P06",
+      "source": "arxiv",
+      "id": "1706.03762"
+    },
+    {
+      "paper_id": "P07",
+      "source": "arxiv",
+      "id": "2001.04451"
+    },
+    {
+      "paper_id": "P08",
+      "source": "arxiv",
+      "id": "1911.02150"
+    },
+    {
+      "paper_id": "P09",
+      "source": "arxiv",
+      "id": "2611.07542"
+    }
+  ],
+  "origin": "auto",
+  "source_topic": "qkv-llm"
+}

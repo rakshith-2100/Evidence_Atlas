@@ -1,0 +1,24 @@
+# secrets
+.env
+bedrock.txt
+smith.txt
+*api_key*
+
+# local environments and caches
+.venv/
+deploy/
+__pycache__/
+.pytest_cache/
+*.pyc
+web/node_modules/
+web/dist/
+
+# generated data (papers, runs, database)
+data/
+
+# notes, design docs and demo material (not part of the code)
+docs/
+Vedios/
+Evidence Atlas Architecture.md
+pyrightconfig.json
+eval/README.md

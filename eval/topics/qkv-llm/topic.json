@@ -1,0 +1,34 @@
+{
+  "topic": "How do query, key and value vectors work in the attention of large language models, and how have they been changed to make LLMs more efficient?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "1706.03762"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "1911.02150"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2305.13245"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2309.06180"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2306.14048"
+    }
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

@@ -1,0 +1,34 @@
+{
+  "topic": "Do large language models gain abilities suddenly as they scale, or is that an artefact of how they are measured?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "2206.07682"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "2304.15004"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2206.04615"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2001.08361"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2203.15556"
+    }
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

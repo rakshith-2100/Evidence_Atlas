@@ -1,0 +1,90 @@
+{
+  "topic": "How do Mistral's open language models compare with Llama 2?",
+  "audience": "curious non-specialist",
+  "sub_questions": [
+    {
+      "question_id": "Q1",
+      "text": "What are the main performance differences between Mistral and Llama 2 models on standard benchmarks?",
+      "needed_fields": [
+        "models_compared",
+        "benchmark_metrics",
+        "performance_results",
+        "model_sizes"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "text": "How do the architectural innovations in Mistral models (e.g., sliding window attention) affect efficiency compared to Llama 2?",
+      "needed_fields": [
+        "architectural_feature",
+        "efficiency_metric",
+        "comparison_result",
+        "context_length"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "text": "For which specific tasks or domains (e.g., coding, reasoning) does one model family outperform the other?",
+      "needed_fields": [
+        "task_domain",
+        "performance_result",
+        "models_compared",
+        "evaluation_dataset"
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "text": "What are the differences in training data, licensing, and release strategy between Mistral and Llama 2?",
+      "needed_fields": [
+        "training_data",
+        "license_type",
+        "release_details",
+        "models_compared"
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "text": "What are the known limitations, risks, or failure modes identified for Mistral models compared to Llama 2?",
+      "needed_fields": [
+        "limitation_type",
+        "risk_description",
+        "models_compared",
+        "evaluation_context"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "2310.06825"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "2404.09785"
+    },
+    {
+      "paper_id": "P03",
+      "source": "pmc",
+      "id": "PMC13101854"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2611.37273"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2408.03562"
+    },
+    {
+      "paper_id": "P06",
+      "source": "arxiv",
+      "id": "2401.04088"
+    }
+  ],
+  "origin": "auto",
+  "source_topic": "example-mistral"
+}

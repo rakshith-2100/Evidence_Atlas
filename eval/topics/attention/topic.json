@@ -1,0 +1,14 @@
+{
+  "topic": "How does the attention mechanism in neural networks work, and what variants have been proposed?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {"paper_id": "P01", "source": "arxiv", "id": "1409.0473"},
+    {"paper_id": "P02", "source": "arxiv", "id": "1508.04025"},
+    {"paper_id": "P03", "source": "arxiv", "id": "1706.03762"},
+    {"paper_id": "P04", "source": "arxiv", "id": "2004.05150"},
+    {"paper_id": "P05", "source": "arxiv", "id": "2205.14135"}
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

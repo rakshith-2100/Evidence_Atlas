@@ -1,0 +1,104 @@
+{
+  "topic": "How does the attention mechanism in neural networks work, and what variants have been proposed?",
+  "audience": "curious non-specialist",
+  "sub_questions": [
+    {
+      "question_id": "Q1",
+      "text": "What are the core principles and original formulation of the attention mechanism in neural networks?",
+      "needed_fields": [
+        "mechanism_description",
+        "architecture_details",
+        "computational_complexity"
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "text": "What methods reduce the quadratic complexity of attention to linear or near-linear in sequence length?",
+      "needed_fields": [
+        "method",
+        "complexity_reduction",
+        "performance_impact"
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "text": "How is the attention mechanism adapted and optimized for vision tasks?",
+      "needed_fields": [
+        "vision_adaptation",
+        "architectural_changes",
+        "performance_metrics"
+      ]
+    },
+    {
+      "question_id": "Q4",
+      "text": "What sparse or structured attention patterns are used to handle long sequences efficiently?",
+      "needed_fields": [
+        "sparsity_pattern",
+        "efficiency_gains",
+        "applicability"
+      ]
+    },
+    {
+      "question_id": "Q5",
+      "text": "What are the limitations and trade-offs of attention mechanisms, especially regarding efficiency and expressiveness?",
+      "needed_fields": [
+        "limitation",
+        "trade-off",
+        "proposed_solution"
+      ]
+    },
+    {
+      "question_id": "Q6",
+      "text": "How do attention-based models extend context length or handle infinite contexts?",
+      "needed_fields": [
+        "context_extension_method",
+        "memory_mechanism",
+        "long-range_performance"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "2004.05150"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "1706.03762"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2010.11929"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2007.14062"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "1409.0473"
+    },
+    {
+      "paper_id": "P06",
+      "source": "arxiv",
+      "id": "2103.14030"
+    },
+    {
+      "paper_id": "P07",
+      "source": "arxiv",
+      "id": "2307.08621"
+    },
+    {
+      "paper_id": "P08",
+      "source": "arxiv",
+      "id": "2006.16236"
+    }
+  ],
+  "origin": "auto",
+  "source_topic": "attention"
+}

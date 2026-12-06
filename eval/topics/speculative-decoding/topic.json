@@ -1,0 +1,34 @@
+{
+  "topic": "How does speculative decoding speed up large language model inference, and how much faster is it in practice?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "2211.17192"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "2302.01318"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2305.09781"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2401.10774"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2401.15077"
+    }
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

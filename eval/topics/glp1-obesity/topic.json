@@ -1,0 +1,34 @@
+{
+  "topic": "Do GLP-1 receptor agonists such as semaglutide reduce body weight in adults with obesity, and is the weight kept off after stopping?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "pmc",
+      "id": "PMC7905697"
+    },
+    {
+      "paper_id": "P02",
+      "source": "pmc",
+      "id": "PMC7988425"
+    },
+    {
+      "paper_id": "P03",
+      "source": "pmc",
+      "id": "PMC8753508"
+    },
+    {
+      "paper_id": "P04",
+      "source": "pmc",
+      "id": "PMC9556320"
+    },
+    {
+      "paper_id": "P05",
+      "source": "pmc",
+      "id": "PMC9542252"
+    }
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

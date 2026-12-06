@@ -1,0 +1,34 @@
+{
+  "topic": "Does retrieval-augmented generation make large language models more factually accurate, and where does it fail?",
+  "audience": "curious non-specialist",
+  "sub_questions": [],
+  "papers": [
+    {
+      "paper_id": "P01",
+      "source": "arxiv",
+      "id": "2005.11401"
+    },
+    {
+      "paper_id": "P02",
+      "source": "arxiv",
+      "id": "2002.08909"
+    },
+    {
+      "paper_id": "P03",
+      "source": "arxiv",
+      "id": "2112.04426"
+    },
+    {
+      "paper_id": "P04",
+      "source": "arxiv",
+      "id": "2307.03172"
+    },
+    {
+      "paper_id": "P05",
+      "source": "arxiv",
+      "id": "2310.11511"
+    }
+  ],
+  "origin": "hand",
+  "source_topic": null
+}

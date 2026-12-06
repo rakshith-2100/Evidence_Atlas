@@ -1,0 +1,25 @@
+{
+  "topic": "How do Mistral's open language models compare with Llama 2?",
+  "audience": "curious non-specialist",
+  "sub_questions": [
+    {
+      "question_id": "Q1",
+      "text": "How do Mistral's open models score on standard benchmarks compared with Llama 2 models of similar or larger size?",
+      "needed_fields": ["benchmark", "model sizes compared", "scores"]
+    },
+    {
+      "question_id": "Q2",
+      "text": "Which architectural choices do these models use for efficiency, and what effect do the authors report?",
+      "needed_fields": ["technique", "reported effect"]
+    },
+    {
+      "question_id": "Q3",
+      "text": "What limitations or caveats do the authors report about their models or their evaluation?",
+      "needed_fields": ["caveat"]
+    }
+  ],
+  "papers": [
+    {"paper_id": "P01", "source": "arxiv", "id": "2310.06825"},
+    {"paper_id": "P02", "source": "arxiv", "id": "2401.04088"}
+  ]
+}
